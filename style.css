@@ -1,0 +1,83 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea, #764ba2, #f093fb);
+    background-size: 300% 300%;
+}
+
+form{
+    width: 340px;
+    height: 340px;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 25px;
+    background: rgba(255, 255, 255, 0.15);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255, 255, 255, 0.35);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+/* .section{
+    padding-top: 30px;
+} */
+#number{
+    padding-top: 4rem;
+    font-size: 6rem;
+    font-weight: 800;
+    color: white;
+    margin: 10px 0 25px 0;
+    text-shadow: 0 5px 20px rgba(0, 0, 0, 0.3);
+}
+
+h2{
+    color: white;
+    margin-bottom: 5px;
+    letter-spacing: 1px;
+}
+p{
+    color: rgba(255, 255, 255, 0.8);
+    margin-bottom: 20px;
+}
+
+.btn-box{
+    display: flex;
+    gap: 6rem;
+    justify-content: center;
+}
+
+button{
+    flex: 1;
+    padding: 13px;
+    font-size: 16px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    color: white;
+    transition: 0.3s;
+}
+.btn-increase{
+    background: rgba(0, 200, 100, 0.75);
+    box-shadow: 0 8px 20px rgba(0, 200, 100, 0.4);
+}
+.btn-increase:hover{
+    transform: translateY(-3px);
+    background: rgb(0, 210, 110);
+}
+.btn-reset{
+    background: rgba(255, 60, 80, 0.75);
+    box-shadow: 0 8px 20px rgba(255, 60, 80, 0.4);
+} 
+.btn-reset:hover{
+    transform: translateY(-3px);
+    background: rgb(255, 70, 90);
+}
